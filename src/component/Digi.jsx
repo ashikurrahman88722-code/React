@@ -1,7 +1,7 @@
 import React, {useState} from 'react';
 import { toast } from "react-toastify";
 const Digi = ({product,carts, setCarts})=>{
-    const [isBought, setIsBought] = useState(false)
+    const [isBought, setIsBought] = useState(carts.some(item => item.id === product.id))
     const handleAddToCart = () => {
   const exists = carts.find(item => item.id === product.id);
   if (exists){
@@ -36,8 +36,6 @@ toast.success("Add to cart✅");
                 </li>
               ))}
             </ul>
-
-            
             <button
   onClick={handleAddToCart}
   className={`w-full py-3 text-white font-semibold rounded-xl ${
