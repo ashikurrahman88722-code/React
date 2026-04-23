@@ -1,16 +1,26 @@
-# React + Vite
+# 📘 DigiTools
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 Live Demo: https://darling-praline-a4af6a.netlify.app/
 
-Currently, two official plugins are available:
+📝 Description
+DigiTools is a modern React-based web application that empowers users to explore, select, and manage premium digital resources such as AI tools, templates, and productivity software. The platform is designed with a clean interface, responsive layouts, and a seamless user experience.
+🚀 Features
+⚡ Fast and responsive design
+🎨 Clean and modern UI
+🔍 User-friendly interface
+📱 Mobile responsive layout
+ 🌐 Live deployment with Netlify
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ 🛠️ Technologies Used
+React.js 
+ JavaScript (ES6+)
+ Tailwind CSS / CSS (update if needed)
 
-## React Compiler
+🙌 Author
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Ashikur Rahman
 
-## Expanding the ESLint configuration
+⭐ Support
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+If you like this project, give it a ⭐ on GitHub!
+
