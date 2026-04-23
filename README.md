@@ -12,10 +12,10 @@ DigiTools is a modern React-based web application that empowers users to explore
 📱 Mobile responsive layout
  🌐 Live deployment with Netlify
 
- 🛠️ Technologies Used
+🛠️ Technologies Used
 React.js 
- JavaScript (ES6+)
- Tailwind CSS / CSS (update if needed)
+JavaScript (ES6+)
+Tailwind CSS / CSS 
 
 🙌 Author
 
